@@ -17,7 +17,7 @@ That’s it. New replies are read automatically. You don’t need to draw a box 
 
 Click the **blue cloud speaker** in the menu bar to pause or resume watching. Under **Settings**, you can choose whether the app opens at login, starts watching automatically, or checks for updates. When the cloud turns red, an update is available.
 
-Skydive Speech looks for visible replies in Skydive’s own window. It can miss a reply that disappears quickly or misread a word. To read something yourself, choose **Stop Watching**, type the text or import a cropped screenshot, then press **Speak**.
+Skydive Speech looks for visible replies in Skydive’s own window. To read something yourself, choose **Stop Watching**, type the text or import a cropped screenshot, then press **Speak**.
 
 ## Privacy
 
