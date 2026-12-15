@@ -21,6 +21,6 @@ Skydive Speech looks for visible replies in Skydive’s own window. To read some
 
 ## Privacy
 
-Text recognition happens on your Mac. Screenshots stay there, and the app never records your microphone or system audio. **Mac** keeps speech local, too. The two OpenAI options send the reply text to OpenAI to generate speech. API usage is billed separately from a ChatGPT plan.
+Text recognition happens on your Mac. Screenshots stay there, and the app never records your microphone or system audio. **Mac** keeps speech local, too. The two OpenAI options send the reply text to OpenAI to generate speech. If you choose to enter an API key and select that as your access method, billed API usage (if you've added API credit to your OpenAI account) is used. If you use the "Sign in with ChatGPT" option, there's no additional charge.
 
 [Release notes](https://github.com/bdjben/Skydive-Speech/releases) · [Contact Benjamin Badejo](mailto:ben@benbadejo.com) · [benbadejo.com](https://www.benbadejo.com)
